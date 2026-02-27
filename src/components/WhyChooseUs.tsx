@@ -45,11 +45,8 @@ const differentiators = [
 
 export default function WhyChooseUs() {
   return (
-    <section id="why-us" className="py-28 bg-dark relative overflow-hidden">
-      {/* Background pattern */}
-      <div className="absolute inset-0 dot-pattern opacity-20" />
-
-      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <section id="why-us" className="py-28 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <motion.div
           initial={{ opacity: 0, y: 30 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -57,13 +54,13 @@ export default function WhyChooseUs() {
           transition={{ duration: 0.5, ease: "easeOut" }}
           className="text-center mb-16"
         >
-          <span className="text-primary-light font-semibold text-sm uppercase tracking-widest mb-3 block">
+          <span className="text-primary font-semibold text-sm uppercase tracking-widest mb-3 block">
             Our Advantage
           </span>
-          <h2 className="text-4xl sm:text-5xl font-bold text-white mb-5 tracking-tight">
+          <h2 className="text-4xl sm:text-5xl font-bold text-text mb-5 tracking-tight">
             Why Choose Us
           </h2>
-          <p className="text-lg text-gray-400 max-w-2xl mx-auto">
+          <p className="text-lg text-text-muted max-w-2xl mx-auto">
             Built by scientists, for scientists. Here&apos;s what sets our platform apart.
           </p>
         </motion.div>
@@ -77,15 +74,15 @@ export default function WhyChooseUs() {
               viewport={{ once: true, margin: "-50px" }}
               transition={{ duration: 0.4, delay: i * 0.07, ease: "easeOut" }}
               whileHover={{ y: -4 }}
-              className="bg-dark-light/60 rounded-2xl p-7 border border-white/10 hover:border-primary/30 transition-all duration-200 cursor-default group"
+              className="bg-surface rounded-2xl p-7 border border-gray-100 hover:border-primary/20 card-glow transition-all duration-200 cursor-default group"
             >
-              <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-primary/20 to-cta/20 flex items-center justify-center mb-4 group-hover:from-primary/30 group-hover:to-cta/30 transition-all duration-200">
-                <item.icon className="h-5 w-5 text-primary-light" />
+              <div className="w-11 h-11 rounded-xl bg-gradient-to-br from-primary/10 to-cta/10 flex items-center justify-center mb-4 group-hover:from-primary/20 group-hover:to-cta/20 transition-all duration-200">
+                <item.icon className="h-5 w-5 text-primary" />
               </div>
-              <h3 className="text-base font-semibold text-white mb-2">
+              <h3 className="text-base font-semibold text-text mb-2">
                 {item.title}
               </h3>
-              <p className="text-sm text-gray-400 leading-relaxed">
+              <p className="text-sm text-text-muted leading-relaxed">
                 {item.desc}
               </p>
             </motion.div>

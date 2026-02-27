@@ -17,18 +17,18 @@ export default function Hero() {
         className="absolute inset-0 w-full h-full opacity-[0.08]"
         xmlns="http://www.w3.org/2000/svg"
       >
-        <circle cx="15%" cy="30%" r="80" stroke="#22D3EE" strokeWidth="1" fill="none" />
-        <circle cx="15%" cy="30%" r="8" fill="#22D3EE" />
-        <line x1="15%" y1="30%" x2="30%" y2="18%" stroke="#22D3EE" strokeWidth="1" />
-        <circle cx="30%" cy="18%" r="6" fill="#22D3EE" />
-        <line x1="30%" y1="18%" x2="40%" y2="25%" stroke="#22D3EE" strokeWidth="0.5" />
-        <circle cx="40%" cy="25%" r="4" fill="#22D3EE" />
-        <circle cx="78%" cy="65%" r="60" stroke="#059669" strokeWidth="1" fill="none" />
-        <circle cx="78%" cy="65%" r="6" fill="#059669" />
-        <line x1="78%" y1="65%" x2="88%" y2="48%" stroke="#059669" strokeWidth="1" />
-        <circle cx="88%" cy="48%" r="5" fill="#059669" />
-        <circle cx="55%" cy="82%" r="45" stroke="#22D3EE" strokeWidth="0.8" fill="none" />
-        <circle cx="55%" cy="82%" r="5" fill="#22D3EE" />
+        <circle cx="15%" cy="30%" r="80" stroke="#D97706" strokeWidth="1" fill="none" />
+        <circle cx="15%" cy="30%" r="8" fill="#D97706" />
+        <line x1="15%" y1="30%" x2="30%" y2="18%" stroke="#D97706" strokeWidth="1" />
+        <circle cx="30%" cy="18%" r="6" fill="#D97706" />
+        <line x1="30%" y1="18%" x2="40%" y2="25%" stroke="#D97706" strokeWidth="0.5" />
+        <circle cx="40%" cy="25%" r="4" fill="#D97706" />
+        <circle cx="78%" cy="65%" r="60" stroke="#B45309" strokeWidth="1" fill="none" />
+        <circle cx="78%" cy="65%" r="6" fill="#B45309" />
+        <line x1="78%" y1="65%" x2="88%" y2="48%" stroke="#B45309" strokeWidth="1" />
+        <circle cx="88%" cy="48%" r="5" fill="#B45309" />
+        <circle cx="55%" cy="82%" r="45" stroke="#D97706" strokeWidth="0.8" fill="none" />
+        <circle cx="55%" cy="82%" r="5" fill="#D97706" />
       </svg>
 
       <div className="relative z-10 max-w-5xl mx-auto px-4 text-center pt-20">

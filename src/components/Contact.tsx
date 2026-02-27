@@ -150,10 +150,10 @@ export default function Contact() {
                       <Phone className="h-5 w-5 text-primary-light" />
                     </div>
                     <a
-                      href="tel:+82-615-5377"
+                      href="tel:+82-62-715-5377"
                       className="text-gray-300 hover:text-primary-light transition-colors duration-200 cursor-pointer"
                     >
-                      +82-615-5377
+                      +82-62-715-5377
                     </a>
                   </div>
                   <div className="flex items-center gap-4">
