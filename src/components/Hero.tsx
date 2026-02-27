@@ -1,0 +1,124 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { ArrowRight, ChevronDown } from "lucide-react";
+
+export default function Hero() {
+  return (
+    <section
+      id="hero"
+      className="relative min-h-screen flex items-center justify-center bg-dark molecular-bg overflow-hidden"
+    >
+      {/* Animated grid dots */}
+      <div className="absolute inset-0 dot-pattern opacity-40" />
+
+      {/* Decorative SVG molecules */}
+      <svg
+        className="absolute inset-0 w-full h-full opacity-[0.08]"
+        xmlns="http://www.w3.org/2000/svg"
+      >
+        <circle cx="15%" cy="30%" r="80" stroke="#22D3EE" strokeWidth="1" fill="none" />
+        <circle cx="15%" cy="30%" r="8" fill="#22D3EE" />
+        <line x1="15%" y1="30%" x2="30%" y2="18%" stroke="#22D3EE" strokeWidth="1" />
+        <circle cx="30%" cy="18%" r="6" fill="#22D3EE" />
+        <line x1="30%" y1="18%" x2="40%" y2="25%" stroke="#22D3EE" strokeWidth="0.5" />
+        <circle cx="40%" cy="25%" r="4" fill="#22D3EE" />
+        <circle cx="78%" cy="65%" r="60" stroke="#059669" strokeWidth="1" fill="none" />
+        <circle cx="78%" cy="65%" r="6" fill="#059669" />
+        <line x1="78%" y1="65%" x2="88%" y2="48%" stroke="#059669" strokeWidth="1" />
+        <circle cx="88%" cy="48%" r="5" fill="#059669" />
+        <circle cx="55%" cy="82%" r="45" stroke="#22D3EE" strokeWidth="0.8" fill="none" />
+        <circle cx="55%" cy="82%" r="5" fill="#22D3EE" />
+      </svg>
+
+      <div className="relative z-10 max-w-5xl mx-auto px-4 text-center pt-20">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, ease: "easeOut" }}
+        >
+          <span className="inline-flex items-center gap-2 bg-primary/15 text-primary-light text-sm font-semibold px-5 py-2 rounded-full mb-8 border border-primary/25">
+            <span className="w-2 h-2 rounded-full bg-cta animate-pulse" />
+            Next-Generation Drug Discovery
+          </span>
+        </motion.div>
+
+        <motion.h1
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 0.12, ease: "easeOut" }}
+          className="text-5xl sm:text-6xl lg:text-7xl font-bold text-white leading-[1.1] mb-8 tracking-tight"
+        >
+          AI-Powered{" "}
+          <span className="gradient-text">Drug Discovery</span>
+        </motion.h1>
+
+        <motion.p
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 0.24, ease: "easeOut" }}
+          className="text-lg sm:text-xl text-gray-400 max-w-2xl mx-auto mb-12 leading-relaxed"
+        >
+          From target to lead candidate in days, not years. Our unified
+          AI platform accelerates small molecule and peptide drug discovery
+          across the entire pipeline.
+        </motion.p>
+
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={{ opacity: 1, y: 0 }}
+          transition={{ duration: 0.7, delay: 0.36, ease: "easeOut" }}
+          className="flex flex-col sm:flex-row items-center justify-center gap-4"
+        >
+          <a
+            href="#platform"
+            className="bg-gradient-to-r from-primary to-cta hover:from-primary-light hover:to-cta-light text-white font-semibold px-8 py-4 rounded-xl transition-all duration-200 flex items-center gap-2 text-base shadow-lg shadow-primary/25 cursor-pointer"
+          >
+            Explore Our Platform
+            <ArrowRight className="h-4 w-4" />
+          </a>
+          <a
+            href="#contact"
+            className="border border-gray-600 hover:border-primary-light text-gray-300 hover:text-primary-light font-semibold px-8 py-4 rounded-xl transition-all duration-200 text-base cursor-pointer"
+          >
+            Contact Us
+          </a>
+        </motion.div>
+
+        {/* Trust metrics */}
+        <motion.div
+          initial={{ opacity: 0 }}
+          animate={{ opacity: 1 }}
+          transition={{ duration: 0.7, delay: 0.6, ease: "easeOut" }}
+          className="mt-20 flex items-center justify-center gap-8 sm:gap-12 text-gray-500"
+        >
+          <div className="text-center">
+            <div className="text-2xl font-bold text-primary-light font-[family-name:var(--font-mono)]">9</div>
+            <div className="text-xs uppercase tracking-wider">AI Modules</div>
+          </div>
+          <div className="w-px h-8 bg-gray-700" />
+          <div className="text-center">
+            <div className="text-2xl font-bold text-primary-light font-[family-name:var(--font-mono)]">7</div>
+            <div className="text-xs uppercase tracking-wider">Databases</div>
+          </div>
+          <div className="w-px h-8 bg-gray-700" />
+          <div className="text-center">
+            <div className="text-2xl font-bold text-primary-light font-[family-name:var(--font-mono)]">2</div>
+            <div className="text-xs uppercase tracking-wider">Modalities</div>
+          </div>
+        </motion.div>
+      </div>
+
+      {/* Scroll indicator */}
+      <motion.div
+        animate={{ y: [0, 8, 0] }}
+        transition={{ repeat: Infinity, duration: 2, ease: "easeInOut" }}
+        className="absolute bottom-8 left-1/2 -translate-x-1/2"
+      >
+        <a href="#about" aria-label="Scroll down" className="cursor-pointer">
+          <ChevronDown className="h-6 w-6 text-gray-600" />
+        </a>
+      </motion.div>
+    </section>
+  );
+}

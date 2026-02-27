@@ -1,0 +1,81 @@
+"use client";
+
+import { motion } from "framer-motion";
+import { Workflow, Crosshair, ShieldCheck, Users } from "lucide-react";
+
+const services = [
+  {
+    icon: Workflow,
+    title: "Full Pipeline Runs",
+    desc: "End-to-end drug discovery from target validation through lead optimization, ADMET profiling, and final reporting.",
+    gradient: "from-primary to-primary-dark",
+  },
+  {
+    icon: Crosshair,
+    title: "Target Analysis",
+    desc: "Deep structural and functional analysis of therapeutic targets with binding site identification and selectivity mapping.",
+    gradient: "from-cta to-primary",
+  },
+  {
+    icon: ShieldCheck,
+    title: "ADMET Profiling",
+    desc: "Comprehensive pharmacokinetic and toxicity predictions using ADMETlab 3.0 with detailed safety assessments.",
+    gradient: "from-primary-light to-primary",
+  },
+  {
+    icon: Users,
+    title: "Custom Consulting",
+    desc: "Tailored AI drug discovery solutions designed around your specific therapeutic area, targets, and development goals.",
+    gradient: "from-cta to-cta-light",
+  },
+];
+
+export default function Services() {
+  return (
+    <section id="services" className="py-28 bg-white">
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-100px" }}
+          transition={{ duration: 0.5, ease: "easeOut" }}
+          className="text-center mb-16"
+        >
+          <span className="text-primary font-semibold text-sm uppercase tracking-widest mb-3 block">
+            What We Offer
+          </span>
+          <h2 className="text-4xl sm:text-5xl font-bold text-text mb-5 tracking-tight">
+            Our Services
+          </h2>
+          <p className="text-lg text-text-muted max-w-2xl mx-auto">
+            Flexible engagement models to accelerate your drug discovery program.
+          </p>
+        </motion.div>
+
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+          {services.map((svc, i) => (
+            <motion.div
+              key={svc.title}
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true, margin: "-50px" }}
+              transition={{ duration: 0.4, delay: i * 0.08, ease: "easeOut" }}
+              whileHover={{ y: -6 }}
+              className="bg-surface rounded-2xl p-8 border border-gray-100 card-glow text-center cursor-default group"
+            >
+              <div className={`inline-flex items-center justify-center w-14 h-14 rounded-xl bg-gradient-to-br ${svc.gradient} mb-6 shadow-lg shadow-primary/10`}>
+                <svc.icon className="h-7 w-7 text-white" />
+              </div>
+              <h3 className="text-lg font-bold text-text mb-3">
+                {svc.title}
+              </h3>
+              <p className="text-sm text-text-muted leading-relaxed">
+                {svc.desc}
+              </p>
+            </motion.div>
+          ))}
+        </div>
+      </div>
+    </section>
+  );
+}
