@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { Workflow, Crosshair, ShieldCheck, Users } from "lucide-react";
+import { Workflow, Crosshair, ShieldCheck, Users, Gift, MessageSquare } from "lucide-react";
 
 const services = [
   {
@@ -75,6 +75,38 @@ export default function Services() {
             </motion.div>
           ))}
         </div>
+
+        <motion.div
+          initial={{ opacity: 0, y: 20 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, margin: "-50px" }}
+          transition={{ duration: 0.5, delay: 0.3, ease: "easeOut" }}
+          className="mt-14 rounded-2xl border border-primary/20 bg-gradient-to-r from-primary/5 to-cta/5 p-8 sm:p-10"
+        >
+          <div className="flex flex-col sm:flex-row items-center gap-6 sm:gap-10">
+            <div className="flex items-center gap-6 shrink-0">
+              <div className="inline-flex items-center justify-center w-14 h-14 rounded-xl bg-gradient-to-br from-cta to-cta-light shadow-lg shadow-cta/10">
+                <Gift className="h-7 w-7 text-white" />
+              </div>
+            </div>
+            <div className="text-center sm:text-left">
+              <h3 className="text-xl font-bold text-text mb-2">
+                Start with 3 Free Sessions
+              </h3>
+              <p className="text-text-muted leading-relaxed">
+                The first 3 sessions are <span className="font-semibold text-cta">free of charge</span>.
+                Subsequent analysis fees will be determined following a consultation.
+              </p>
+            </div>
+            <a
+              href="#contact"
+              className="shrink-0 inline-flex items-center gap-2 bg-cta hover:bg-cta-light text-white font-semibold px-6 py-3 rounded-xl transition-colors cursor-pointer"
+            >
+              <MessageSquare className="h-4 w-4" />
+              Book a Consultation
+            </a>
+          </div>
+        </motion.div>
       </div>
     </section>
   );
