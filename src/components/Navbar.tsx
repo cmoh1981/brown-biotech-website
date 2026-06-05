@@ -8,6 +8,7 @@ const navLinks = [
   { label: "About", href: "#about" },
   { label: "Platform", href: "#platform" },
   { label: "Services", href: "#services" },
+  { label: "biostatx", href: "/biostatx" },
   { label: "Why Us", href: "#why-us" },
   { label: "Contact", href: "#contact" },
 ];
